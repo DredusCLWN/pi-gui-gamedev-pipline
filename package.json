@@ -1,0 +1,26 @@
+{
+  "name": "pi-gui-gamedev-pipline",
+  "version": "0.1.0",
+  "description": "Self-contained free-only agentic game development pipeline for Three.js web and Unity projects. Extracted from PIGUI; installs with one agent command from a git URL.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "pi-gui-gamedev-installer": "./install.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "install-game": "node install.mjs",
+    "test": "node --test --test-isolation=none \"tests/*.test.mjs\" \"scripts/unity-game-pipeline/tests/*.test.mjs\" \"scripts/web-game-pipeline/tests/*.test.mjs\"",
+    "test:installer": "node --test --test-isolation=none \"tests/*.test.mjs\"",
+    "test:unity": "node --test --test-isolation=none \"scripts/unity-game-pipeline/tests/*.test.mjs\"",
+    "test:web": "node --test --test-isolation=none \"scripts/web-game-pipeline/tests/*.test.mjs\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.9.8",
+    "typescript": "5.9.3"
+  }
+}

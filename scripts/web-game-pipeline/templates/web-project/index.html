@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0e161b" />
+    <title>{{TITLE}}</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" aria-label="{{TITLE}} game canvas"></canvas>
+      <header id="hud">
+        <h1 id="game-title">{{TITLE}}</h1>
+        <div id="stats">
+          <span id="score-label" data-score="0">0 / 3</span>
+          <span id="status-label">CLICK THE LUMEN CUBE</span>
+        </div>
+      </header>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
